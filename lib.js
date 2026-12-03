@@ -147,7 +147,10 @@ function mostrar_informacion(atletas) {
     //     if (atleta.includes(atleta)) {
     //         total++;
     //     }
+    
     // });
+
+
     let mensaje = "se muestra " + cont + " de " + total + " atletas registrados";
     let msg = document.getElementById("msg-info");
     msg.textContent = mensaje;
